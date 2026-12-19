@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#122b25">
+    <title>FixMate — Hostel maintenance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="top"><a class="brand" href="./"><span class="logo">✳</span> FixMate<span class="brand-small">HOSTEL
+                CARE</span></a>
+        <div class="top-right"><span class="local"><i></i> On-device ticket storage</span><label class="language"><span
+                    class="sr-only">Conversation language</span><select id="language">
+                    <option value="en-IN">English</option>
+                    <option value="hi-IN">हिन्दी</option>
+                    <option value="gu-IN">ગુજરાતી</option>
+                </select></label></div>
+    </header>
+    <main>
+        <section class="intro">
+            <div>
+                <p class="eyebrow">RESIDENT SUPPORT</p>
+                <h1>Something broken?<br><em>Just tell us.</em></h1>
+                <p>Report a hostel maintenance issue by voice. FixMate will gather the details and prepare a request you
+                    can share with your warden.</p>
+            </div><button class="secondary" id="new">＋ New request</button>
+        </section>
+        <div class="workspace">
+            <section class="card conversation">
+                <div class="card-head">
+                    <div class="agent"><span class="agent-icon">✳</span>
+                        <div>
+                            <h2>FixMate assistant</h2><span id="status">Ready to help</span>
+                        </div>
+                    </div><button id="sound" class="quiet" aria-pressed="true">♪ Voice on</button>
+                </div>
+                <div id="messages" class="messages" role="log" aria-live="polite"></div>
+                <div class="voice-area"><button id="mic" class="mic" aria-label="Start microphone"><svg
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="9" y="3" width="6" height="12" rx="3" />
+                            <path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8" />
+                        </svg></button><strong id="mic-label">Tap to speak</strong><small id="voice-help">One turn at a
+                        time · allow microphone access</small>
+                    <div id="error" role="status"></div>
+                </div>
+                <form id="form"><input id="input" autocomplete="off" placeholder="Or type your answer..."
+                        maxlength="500" aria-label="Your answer"><button class="send" type="submit"
+                        aria-label="Send message">➤</button></form>
+                <div class="privacy">Microphone audio may be processed by your browser's speech service. Tickets remain
+                    in this browser unless you share them.</div>
+            </section>
+            <aside>
+                <section class="card draft">
+                    <div class="card-head">
+                        <div>
+                            <p class="eyebrow">REQUEST PREVIEW</p>
+                            <h2>Maintenance ticket</h2>
+                        </div><span id="stage" class="pill">Draft</span>
+                    </div>
+                    <div id="progress" class="progress" aria-label="Progress"></div>
+                    <div id="draft-fields"></div>
+                    <div id="urgent" class="warning" hidden>This may need urgent attention. Contact hostel staff
+                        directly; this tool does not dispatch help.</div>
+                    <div id="actions"></div>
+                    <div class="note">Nothing is sent automatically. Review your ticket and share it yourself.</div>
+                </section>
+                <section class="card examples">
+                    <h2>Try saying</h2><button data-example="The ceiling fan in room 302 isn't working">“The ceiling fan
+                        in room 302 isn't working”</button><button
+                        data-example="There's a leaking tap in the washroom">“There's a leaking tap in the
+                        washroom”</button><button data-example="The WiFi keeps disconnecting">“The WiFi keeps
+                        disconnecting”</button>
+                </section>
+            </aside>
+        </div>
+        <section class="card history">
+            <div class="card-head">
+                <div>
+                    <p class="eyebrow">THIS DEVICE</p>
+                    <h2>Saved requests</h2>
+                </div><button class="quiet" id="export">Export all</button>
+            </div>
+            <div id="history"></div>
+        </section>
+        <footer>FixMate · Prototype for hostel maintenance reporting <span>Not connected to hostel staff or emergency
+                services.</span></footer>
+    </main>
+    <script type="module" src="app.mjs"></script>
+</body>
+
+</html>
