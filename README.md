@@ -61,6 +61,10 @@ At confirm, say “change issue”, “change location”, “change access” o
 
 English (India), Hindi and Gujarati selectable speech locales and localized prompts. Hindi and Gujarati are experimental: only text-driven examples and numeral extraction were unit-tested, not microphone recognition by real users. English is recommended for the first live demo. Code switching, room numbers spoken as words, speech in noisy rooms, recognition errors and unavailable device voices may fail. Users can correct via the UI or type. A browser might send microphone audio to a platform speech service; audio is not proactively recorded or uploaded by FixMate itself. Avoid personal, identifying or sensitive data during a public demo.
 
+## Security and privacy
+
+This is a public, static prototype with no login, server, or access control. Tickets are stored as readable data in the current browser profile's local storage; anyone using that same browser profile can view them. Use fictional demo details, and use **Clear saved requests** or the browser's site-data controls to remove them. The app does not send tickets to a FixMate server. Browser speech recognition may send microphone audio to the browser provider, depending on browser settings. The page restricts loaded scripts and resources with a Content Security Policy, but this does not make the browser, device, accounts, or speech provider risk-free.
+
 ## What is and is not delivered
 
 - Structured reporting, corrections, explicit confirmation, generated IDs, local persistence, copy/share/download, JSON export and deletion.
