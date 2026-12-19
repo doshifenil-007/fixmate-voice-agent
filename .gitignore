@@ -1,4 +1,17 @@
+# Dependencies and generated output
 node_modules/
+coverage/
+
+# Local environment files and secrets
+.env*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Archives and debug logs
 *.zip
 *.tar.gz
-.env
+npm-debug.log*
