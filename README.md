@@ -1,6 +1,6 @@
 # FixMate — Voice-first hostel maintenance assistant
 
-**Option 1: Voice agent** | Comsync Forward Deployed Engineering Intern task
+**Option 1: Voice agent** | 
 
 FixMate helps residents turn a spoken description of a hostel problem into a maintenance ticket. A resident can speak naturally, respond to follow-up questions, review a spoken summary, correct fields and confirm the request. The ticket can be copied, downloaded or shared with a warden; nothing is sent by the app automatically.
 
